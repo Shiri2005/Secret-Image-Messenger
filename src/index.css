@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* ==================================================
+   Secret Image Messenger — Hacker Theme (Pure CSS)
+   ================================================== */
+
+  
+
+   /* ==========================
+      Base Styles
+      ========================== */
+   html, body {
+     margin: 0;
+     padding: 0;
+     font-family: 'Share Tech Mono', monospace;
+     background: radial-gradient(ellipse at center, #050510 0%, #0f001e 100%);
+     color: #00ffcc;
+     height: 100%;
+     overflow-x: hidden;
+     cursor: none;
+   }
+   
+   /* ==========================
+      Custom Cursor
+      ========================== */
+   body::after {
+     content: '';
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 2px;
+     height: 1.2em;
+     background: #00ffcc;
+     animation: blink 1s step-end infinite;
+     pointer-events: none;
+     z-index: 9999;
+   }
+   
+   @keyframes blink {
+     50% { opacity: 0; }
+   }
+   
+   /* ==========================
+      Matrix Rain Effect
+      ========================== */
+   .matrix-bg {
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     background: linear-gradient(transparent 90%, rgba(0, 255, 204, 0.1) 100%);
+     animation: matrixRain 20s linear infinite;
+     pointer-events: none;
+     z-index: 0;
+   }
+   
+   @keyframes matrixRain {
+     0% { background-position: 0 0; }
+     100% { background-position: 0 100%; }
+   }
+   
+   /* ==========================
+      Terminal Scrollbar
+      ========================== */
+   .terminal-scrollbar::-webkit-scrollbar {
+     width: 8px;
+   }
+   
+   .terminal-scrollbar::-webkit-scrollbar-track {
+     background: #000000;
+   }
+   
+   .terminal-scrollbar::-webkit-scrollbar-thumb {
+     background: #00ffcc;
+     border-radius: 4px;
+   }
+   
+   /* ==========================
+      Typewriter Animation
+      ========================== */
+   .typewriter {
+     overflow: hidden;
+     border-right: 2px solid #00ffcc;
+     white-space: nowrap;
+     animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+   }
+   
+   @keyframes typing {
+     from { width: 0 }
+     to { width: 100% }
+   }
+   
+   @keyframes blink-caret {
+     from, to { border-color: transparent }
+     50% { border-color: #00ffcc }
+   }
+   
+   /* ==========================
+      Neon Glow Effects
+      ========================== */
+   .neon-glow {
+     box-shadow: 0 0 5px #00ffcc, 0 0 10px #00ffcc, 0 0 15px #00ffcc;
+   }
+   
+   .neon-glow-purple {
+     box-shadow: 0 0 5px #b400ff, 0 0 10px #b400ff, 0 0 15px #b400ff;
+   }
+   
+   /* ==========================
+      Hover Glow Animations
+      ========================== */
+   .glow-hover {
+     transition: all 0.3s ease-in-out;
+   }
+   
+   .glow-hover:hover {
+     box-shadow: 0 0 15px #00fff7, 0 0 30px #00fff7;
+     transform: scale(1.05);
+   }
+   
+   /* ==========================
+      Utility Classes
+      ========================== */
+   .btn {
+     background-color: transparent;
+     border: 1px solid #00ffcc;
+     color: #00ffcc;
+     padding: 10px 20px;
+     border-radius: 8px;
+     text-transform: uppercase;
+     cursor: pointer;
+     letter-spacing: 1px;
+     transition: all 0.3s ease-in-out;
+   }
+   
+   .btn:hover {
+     background-color: #00ffcc;
+     color: #050510;
+     box-shadow: 0 0 15px #00ffcc;
+   }
+   
+   .card {
+     background: rgba(10, 10, 20, 0.6);
+     border: 1px solid rgba(0, 255, 204, 0.3);
+     border-radius: 12px;
+     padding: 20px;
+     margin: 10px 0;
+     backdrop-filter: blur(8px);
+     transition: transform 0.3s ease-in-out;
+   }
+   
+   .card:hover {
+     transform: translateY(-3px);
+     box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+   }
+   
+   /* ==========================
+      Text & Headings
+      ========================== */
+   h1, h2, h3 {
+     color: #00ffcc;
+     text-shadow: 0 0 10px #00ffcc;
+   }
+   
+   a {
+     color: #00fff7;
+     text-decoration: none;
+   }
+   
+   a:hover {
+     text-shadow: 0 0 8px #00fff7;
+   }
+   
+   /* ==========================
+      Page Layout Helpers
+      ========================== */
+   .container {
+     position: relative;
+     z-index: 1;
+     width: 90%;
+     max-width: 1000px;
+     margin: 0 auto;
+     padding-top: 50px;
+   }
+   
+   .flex {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+   
+   .column {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+   }
+   
+   .center-text {
+     text-align: center;
+   }
+   
